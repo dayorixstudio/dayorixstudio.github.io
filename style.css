@@ -124,3 +124,9 @@ footer p {
         padding: 35px 16px;
     }
 }
+.brand-logo {
+    width: 90px;
+    height: 90px;
+    display: block;
+    margin: 0 auto 18px;
+}
