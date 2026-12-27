@@ -1,72 +1,83 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dayorix Studio - Simple apps. Better days.">
+    <meta name="description" content="Plan your tasks and build your vocabulary, one day at a time.">
+    <meta name="color-scheme" content="light dark">
     <title>Dayorix Studio</title>
+    <link rel="canonical" href="https://dayorixstudio.github.io/index.html">
+    <link rel="alternate" hreflang="en" href="https://dayorixstudio.github.io/index.html">
+    <link rel="alternate" hreflang="tr" href="https://dayorixstudio.github.io/tr/index.html">
+    <link rel="alternate" hreflang="de" href="https://dayorixstudio.github.io/de/index.html">
+    <link rel="alternate" hreflang="es" href="https://dayorixstudio.github.io/es/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://dayorixstudio.github.io/index.html">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <script src="assets/theme.js"></script>
 </head>
 <body>
-
-  <header>
-    <img src="logo.svg" alt="Dayorix Logo" class="brand-logo">
-    <h1>Dayorix Studio</h1>
-    <p>Simple apps. Better days.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+    <div class="bar">
+        <a class="brand" href="index.html">
+            <img src="logo.svg" alt="" class="brand-logo" width="44" height="44">
+            <span>Dayorix Studio<small>Simple apps. Better days.</small></span>
+        </a>
+        <nav class="sections" aria-label="Apps · Dayorix Studio"><a href="index.html" aria-current="page">Home</a><a href="apps.html">Apps</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a></nav>
+        <div class="preferences">
+            <nav class="language" aria-label="Language"><a hreflang="en" lang="en" aria-label="English" href="index.html" aria-current="true">EN</a><a hreflang="tr" lang="tr" aria-label="Türkçe" href="tr/index.html">TR</a><a hreflang="de" lang="de" aria-label="Deutsch" href="de/index.html">DE</a><a hreflang="es" lang="es" aria-label="Español" href="es/index.html">ES</a></nav>
+            <label class="theme"><span class="sr">Theme</span><select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+        </div>
+    </div>
 </header>
-
-    <main>
-        <section class="hero">
-            <h2>Meet Dayorix</h2>
-            <p>Plan your day. Stay focused. Achieve more.</p>
-            <span class="badge">Coming soon to Google Play</span>
-        </section>
-
-        <section class="features">
-            <h2>Designed for your everyday life</h2>
-
-            <div class="feature-grid">
-                <article>
-                    <h3>Task Management</h3>
-                    <p>Organize your tasks, categories and priorities.</p>
-                </article>
-
-                <article>
-                    <h3>Focus Timer</h3>
-                    <p>Stay productive and track your progress.</p>
-                </article>
-
-                <article>
-                    <h3>16 Languages</h3>
-                    <p>Productivity without language barriers.</p>
-                </article>
-
-                <article>
-                    <h3>Offline & Ad-free</h3>
-                    <p>No account required. No distracting ads.</p>
-                </article>
-
-                <article>
-                    <h3>Reminders</h3>
-                    <p>Never forget your important tasks.</p>
-                </article>
-
-                <article>
-                    <h3>Local Backup</h3>
-                    <p>Keep control of your own data.</p>
-                </article>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="impressum.html">Impressum</a>
-    <a href="mailto:dayorixstudio@gmail.com">Contact</a>
+<main id="main">
+<section class="hero">
+    <div class="split">
+        <div class="intro">
+            <h1>Meet Dayorix</h1>
+            <p>Organise your day. Learn new languages. Achieve more.</p>
+            <a href="apps.html" class="badge">Explore apps <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="phones"><div class="device"><img src="assets/en/todo.png" width="1080" height="1920" alt="Dayorix To-Do task list with priorities and progress" loading="eager"></div><div class="device"><img src="assets/en/02-card.png" width="1080" height="1920" alt="Word card with IPA and an example sentence · intricate (C2)" loading="eager"></div></div>
+    </div>
+</section>
+<div class="features app-overview">
+    <section class="app-features todo">
+        <div class="app-heading">
+            <div class="app-title"><img src="logo.svg" width="56" height="56" alt=""><h2>Dayorix To-Do</h2></div>
+            <div class="card-actions"><a class="action" href="todo.html" aria-label="View app · Dayorix To-Do">View app <span aria-hidden="true">→</span></a><span class="availability">Coming soon</span></div>
+        </div>
+        <p>Organise tasks, set reminders and focus with a timer.</p>
+        <div class="feature-grid">
+            <article><h3>Task Management</h3><p>Organize your tasks, categories and priorities.</p></article>
+            <article><h3>Focus Timer</h3><p>Stay productive and track your progress.</p></article>
+            <article><h3>Offline and ad-free</h3><p>Organise your tasks offline, without adverts or an account.</p></article>
+        </div>
+    </section>
+    <section class="app-features vocabulary">
+        <div class="app-heading">
+            <div class="app-title"><img src="assets/vocabulary.png" width="56" height="56" alt=""><h2>Dayorix Vocabulary</h2></div>
+            <div class="card-actions"><a class="action" href="vocabulary.html" aria-label="View app · Dayorix Vocabulary">View app <span aria-hidden="true">→</span></a><span class="availability">Coming soon</span></div>
+        </div>
+        <p>Choose from 12 language pairs across Turkish, German, English and Spanish.</p>
+        <div class="feature-grid">
+            <article><h3>10,000 concepts from A1 to C2</h3><p>Learn new words with example sentences and pronunciation in four languages.</p></article>
+            <article><h3>Interactive language exercises</h3><p>Practise with six types of exercise, from listening to matching.</p></article>
+            <article><h3>Learning progress and statistics</h3><p>Track your daily goals and see which words are due for review.</p></article>
+        </div>
+    </section>
+</div>
+</main>
+<footer>
+    <nav aria-label="Dayorix Studio">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="en/impressum.html">Impressum</a>
+        <a href="contact.html">Contact</a>
+        <a class="email" href="mailto:dayorixstudio@gmail.com">dayorixstudio@gmail.com</a>
+    </nav>
     <p>&copy; 2026 Dayorix Studio</p>
 </footer>
-
 </body>
 </html>
